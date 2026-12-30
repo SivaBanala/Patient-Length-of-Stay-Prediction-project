@@ -1,0 +1,14 @@
+# Patient Length-of-Stay Prediction
+# Install with: python -m pip install -r requirements.txt
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+streamlit
+jupyter
+ipykernel
+python -m pip install --upgrade --force-reinstall matplotlib
